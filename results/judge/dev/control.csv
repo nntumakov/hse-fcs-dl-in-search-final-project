@@ -1,0 +1,5 @@
+miracl,judge,pairs,relevant,matches,agreement
+0,astra,50,1,49,0.98
+0,sol,50,1,49,0.98
+1,astra,50,45,45,0.9
+1,sol,50,46,46,0.92

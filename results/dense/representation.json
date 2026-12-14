@@ -1,0 +1,9 @@
+{
+  "model": "e5",
+  "system": "e5-exact",
+  "threshold": 0.005,
+  "ndcg": {
+    "e5-exact": 0.8145291318378639,
+    "minilm-exact": 0.37552956059391956
+  }
+}

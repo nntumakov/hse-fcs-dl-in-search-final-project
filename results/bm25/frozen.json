@@ -1,0 +1,20 @@
+{
+  "baseline": {
+    "system": "baseline",
+    "mode": "word",
+    "accents": true,
+    "title": false,
+    "k1": 1.5,
+    "b": 0.75,
+    "phrase_bonus": false
+  },
+  "winner": {
+    "system": "phrase",
+    "mode": "stem",
+    "accents": true,
+    "title": true,
+    "k1": 0.8,
+    "b": 0.5,
+    "phrase_bonus": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "systems": {
+    "fusion-ivf-fp32": {
+      "model": "e5",
+      "method": "blocks",
+      "nlist": 1024,
+      "nprobe": 82
+    },
+    "fusion-ivf-int8": {
+      "model": "e5",
+      "method": "blocks",
+      "nlist": 1024,
+      "nprobe": 82,
+      "int8_folder": "compress/int8"
+    }
+  },
+  "lexical": {
+    "system": "phrase",
+    "mode": "stem",
+    "accents": true,
+    "title": true,
+    "k1": 0.8,
+    "b": 0.5,
+    "phrase_bonus": true
+  },
+  "alpha": 0.75,
+  "depth": 1000,
+  "normalization": "z-score",
+  "sources": {
+    "fusion-ivf-fp32": "e5-blocks-1024-82",
+    "fusion-ivf-int8": "e5-int8-blocks-1024-82"
+  }
+}

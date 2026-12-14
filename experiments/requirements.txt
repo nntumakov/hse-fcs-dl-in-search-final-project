@@ -1,0 +1,14 @@
+numpy==2.2.6
+pandas==2.2.3
+pymorphy3==2.0.6
+pymorphy3-dicts-ru==2.4.417150.4580142
+PyStemmer==3.0.0
+ipykernel==6.29.5
+nbconvert==7.16.6
+torch==2.8.0
+transformers==4.57.6
+tokenizers==0.22.2
+scikit-learn==1.7.2
+matplotlib==3.10.7
+sentencepiece==0.2.1
+threadpoolctl==3.8.0

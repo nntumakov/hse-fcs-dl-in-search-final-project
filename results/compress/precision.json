@@ -1,0 +1,110 @@
+{
+  "configs": {
+    "fp32": {
+      "model": "e5",
+      "shape": [
+        500000,
+        768
+      ],
+      "system": "fp32",
+      "folder": "e5",
+      "dtype": "float32"
+    },
+    "fp16": {
+      "model": "e5",
+      "shape": [
+        500000,
+        768
+      ],
+      "system": "fp16",
+      "folder": "compress/fp16",
+      "dtype": "float16",
+      "block_size": 1024,
+      "build_s": 2.991134563999367
+    },
+    "int8": {
+      "model": "e5",
+      "shape": [
+        500000,
+        768
+      ],
+      "system": "int8",
+      "folder": "compress/int8",
+      "dtype": "int8",
+      "block_size": 1024,
+      "calibration": "minmax",
+      "sample_size": 50000,
+      "sample_seed": 20260605,
+      "build_s": 2.3341514829953667
+    },
+    "binary-int8-100": {
+      "model": "e5",
+      "shape": [
+        500000,
+        768
+      ],
+      "system": "binary-int8-100",
+      "folder": "compress/int8",
+      "dtype": "int8",
+      "block_size": 1024,
+      "calibration": "minmax",
+      "sample_size": 50000,
+      "sample_seed": 20260605,
+      "build_s": 2.3341514829953667,
+      "candidates": 100,
+      "signs_s": 0.28607233699585777
+    },
+    "binary-int8-200": {
+      "model": "e5",
+      "shape": [
+        500000,
+        768
+      ],
+      "system": "binary-int8-200",
+      "folder": "compress/int8",
+      "dtype": "int8",
+      "block_size": 1024,
+      "calibration": "minmax",
+      "sample_size": 50000,
+      "sample_seed": 20260605,
+      "build_s": 2.3341514829953667,
+      "candidates": 200,
+      "signs_s": 0.28607233699585777
+    },
+    "binary-int8-500": {
+      "model": "e5",
+      "shape": [
+        500000,
+        768
+      ],
+      "system": "binary-int8-500",
+      "folder": "compress/int8",
+      "dtype": "int8",
+      "block_size": 1024,
+      "calibration": "minmax",
+      "sample_size": 50000,
+      "sample_seed": 20260605,
+      "build_s": 2.3341514829953667,
+      "candidates": 500,
+      "signs_s": 0.28607233699585777
+    },
+    "binary-int8-1000": {
+      "model": "e5",
+      "shape": [
+        500000,
+        768
+      ],
+      "system": "binary-int8-1000",
+      "folder": "compress/int8",
+      "dtype": "int8",
+      "block_size": 1024,
+      "calibration": "minmax",
+      "sample_size": 50000,
+      "sample_seed": 20260605,
+      "build_s": 2.3341514829953667,
+      "candidates": 1000,
+      "signs_s": 0.28607233699585777
+    }
+  },
+  "binary": "binary-int8-1000"
+}

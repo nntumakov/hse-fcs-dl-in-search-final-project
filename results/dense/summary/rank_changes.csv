@@ -1,0 +1,7 @@
+system,missed,rescued,low,promoted,lost100,lost10
+baseline,49,4,133,17,261,398
+phrase,49,0,133,0,0,0
+e5-exact,49,47,133,122,3,12
+e5-ivf-256-64,49,45,133,123,6,12
+fusion-0.75,49,46,133,121,2,7
+minilm-exact,49,25,133,60,246,401

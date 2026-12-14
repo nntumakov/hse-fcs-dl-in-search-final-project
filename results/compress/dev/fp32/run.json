@@ -1,0 +1,53 @@
+{
+  "model_id": "intfloat/multilingual-e5-base",
+  "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "role_prefix": true,
+  "max_length": 512,
+  "pooling": "masked mean + L2",
+  "fields": "title + newline + text",
+  "dtype": "float32",
+  "shape": [
+    500000,
+    768
+  ],
+  "matrix_bytes": 1536000000,
+  "matrix_disk_bytes": 1536000128,
+  "ram_bytes": 1536000000,
+  "disk_bytes": 1536000128,
+  "arrays_bytes": {
+    "docs": 1536000000
+  },
+  "device": "NVIDIA GeForce RTX 3090",
+  "source": "dense/dev/e5-exact",
+  "model": "e5",
+  "system": "fp32",
+  "folder": "e5",
+  "stage": "022",
+  "control": "fp32",
+  "factor": "compression",
+  "split": "dev",
+  "depth": 1000,
+  "N": 500000,
+  "seed": 20260605,
+  "n_queries": 1252,
+  "code": "9f5a27840cb101ba",
+  "corpus": "MIRACL-RU v1.0 / sample seed 20260605",
+  "ids": "data/sample/slice_ids.txt",
+  "cpu": "AMD Ryzen 5 7500F 6-Core Processor",
+  "threads": 1,
+  "python": "3.12.3",
+  "packages": {
+    "numpy": "2.2.6",
+    "torch": "2.8.0",
+    "transformers": "4.57.6",
+    "scikit-learn": "1.7.2",
+    "pandas": "2.2.3"
+  },
+  "process_peak_mib": 990.41015625,
+  "nDCG@10": 0.7567221535699207,
+  "MAP": 0.6826655657274736,
+  "MRR@10": 0.7981499442162381,
+  "Recall@100": 0.9895846011461027,
+  "Judged@10": 0.609664536741214,
+  "write_run_s": 0.7856739279959584
+}

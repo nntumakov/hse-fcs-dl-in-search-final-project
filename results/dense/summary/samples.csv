@@ -1,0 +1,5 @@
+experiment,n,file,selection,seed
+encode,2048,../diagnostics/pilot_ids.txt,случайные абзацы,20260605
+geometry,8192,../diagnostics/geometry_ids.txt,"случайные абзацы, общие для двух моделей",20260605
+fields,20000,../diagnostics/field_ids.txt,все оцененные train-абзацы и случайный фон,20260605
+ivf,32768,../diagnostics/centroid_rows.txt,номера строк для обоих вариантов nlist,20260605

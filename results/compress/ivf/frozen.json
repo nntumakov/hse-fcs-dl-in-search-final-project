@@ -1,0 +1,35 @@
+{
+  "model": "e5",
+  "system": "e5-blocks-1024-82",
+  "method": "blocks",
+  "nlist": 1024,
+  "nprobe": 82,
+  "threshold": 0.95,
+  "metric": "ann100",
+  "objective": "min vector_p95_ms below exact",
+  "train_queries": 256,
+  "grid": {
+    "256": [
+      1,
+      4,
+      16,
+      64,
+      66,
+      96
+    ],
+    "1024": [
+      1,
+      4,
+      16,
+      64,
+      82,
+      96
+    ]
+  },
+  "depth": 1000,
+  "exact_p95_ms": 82.73857224412495,
+  "train_ann100": 0.95046875,
+  "train_p95_ms": 23.888708747108467,
+  "selected_utc": "2026-12-12T20:16:06.347061+00:00",
+  "preliminary": true
+}
