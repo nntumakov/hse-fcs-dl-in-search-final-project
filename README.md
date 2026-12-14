@@ -26,10 +26,15 @@
 
 Для полного прогона нужны Linux, CUDA и доступ к [MIRACL](https://huggingface.co/datasets/miracl/miracl) и [корпусу](https://huggingface.co/datasets/miracl/miracl-corpus). В опытах использовали один поток CPU и seed = 20260605.
 
-1. Выполните [ноутбуки](experiments/notebooks/) 001-024 по порядку.
-2. Из `experiments/` запустите замер времени и памяти командой `python -m src.evaluation.final_cost`.
-3. Выполните 026, 027 и 029. Из `experiments/` вызовите [write_graded](experiments/src/evaluation/pool.py) с аргументом `Path("../results")`. Для новых пар потребуются оценки судей.
-4. Пересоберите отчеты 025 и 028.
+В корне свежей копии репозитория запустите [скрипт](reproduce.sh).
+
+```bash
+./reproduce.sh
+```
+
+Скрипт скачает данные, построит индексы и повторит замеры. При этом он обновит таблицы в `results/` и выводы ячеек в ноутбуках.
+
+Для test-b используем [сохраненные оценки](results/judge/graded/). Если в выдаче появятся новые пары из вопроса и абзаца, их нужно будет оценить отдельно.
 
 ## Демо
 
