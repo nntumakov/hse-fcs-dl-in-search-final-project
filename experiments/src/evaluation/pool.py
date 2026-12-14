@@ -9,6 +9,7 @@ import pandas as pd
 from ..data.queries import read_topics
 from ..data.sampling import read_documents
 from ..retrieval.run import read_run
+from ..utils.path import data_dir
 
 SYSTEMS = ["bm25", "e5-exact", "minilm-exact", "fusion-0.75"]
 
@@ -101,3 +102,7 @@ def write_graded(results: Path):
             labels = pd.read_csv(out / "pool.csv", index_col="pair_id")[judge]
         pool[judge] = labels.loc[pool.index]
     pool.rename(columns={"bm25": "phrase"}).to_csv(out / "pool.csv", float_format="%.0f")
+
+
+if __name__ == "__main__":
+    write_graded(data_dir().parent / "results")
