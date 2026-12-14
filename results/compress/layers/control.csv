@@ -1,0 +1,3 @@
+role,n,min_cosine,max_abs
+passage,20000,0.9999995,9.3504786e-07
+query,256,0.99999976,0.0

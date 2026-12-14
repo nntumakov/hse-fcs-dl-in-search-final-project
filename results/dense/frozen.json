@@ -1,0 +1,117 @@
+{
+  "models": {
+    "e5": {
+      "model_id": "intfloat/multilingual-e5-base",
+      "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+      "role_prefix": true,
+      "max_length": 512,
+      "pooling": "masked mean + L2",
+      "fields": "title + newline + text",
+      "dtype": "float32",
+      "shape": [
+        500000,
+        768
+      ]
+    },
+    "minilm": {
+      "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "revision": "e04d38a7d68c60a7a95390045400a555127ab033",
+      "role_prefix": false,
+      "max_length": 128,
+      "pooling": "masked mean + L2",
+      "fields": "title + newline + text",
+      "dtype": "float32",
+      "shape": [
+        500000,
+        384
+      ]
+    }
+  },
+  "representation": {
+    "model": "e5",
+    "system": "e5-exact",
+    "threshold": 0.005,
+    "ndcg": {
+      "e5-exact": 0.8145291318378639,
+      "minilm-exact": 0.37552956059391956
+    }
+  },
+  "exact": [
+    {
+      "model": "e5",
+      "system": "e5-exact",
+      "nlist": 0,
+      "nprobe": 0
+    },
+    {
+      "model": "minilm",
+      "system": "minilm-exact",
+      "nlist": 0,
+      "nprobe": 0
+    }
+  ],
+  "working": {
+    "model": "e5",
+    "system": "e5-exact",
+    "nlist": 0,
+    "nprobe": 0
+  },
+  "ivf": {
+    "model": "e5",
+    "system": "e5-ivf-256-64",
+    "nlist": 256,
+    "nprobe": 64
+  },
+  "lexical": {
+    "baseline": {
+      "system": "baseline",
+      "mode": "word",
+      "accents": true,
+      "title": false,
+      "k1": 1.5,
+      "b": 0.75,
+      "phrase_bonus": false
+    },
+    "winner": {
+      "system": "phrase",
+      "mode": "stem",
+      "accents": true,
+      "title": true,
+      "k1": 0.8,
+      "b": 0.5,
+      "phrase_bonus": true
+    }
+  },
+  "alpha": 0.75,
+  "inner_alpha": 0.75,
+  "depth": 1000,
+  "coverage_depth": 100,
+  "fusion": {
+    "ddof": 0,
+    "epsilon": 1e-08,
+    "missing": "min(z) - 1",
+    "empty": 0
+  },
+  "primary": [
+    "phrase",
+    "e5-exact"
+  ],
+  "inputs": {
+    "e5": {
+      "query_prefix": "query: ",
+      "passage_prefix": "passage: ",
+      "separator": "\n",
+      "empty_title": "text",
+      "tokenizer_revision": "d128750597153bb5987e10b1c3493a34e5a4502a"
+    },
+    "minilm": {
+      "query_prefix": "",
+      "passage_prefix": "",
+      "separator": "\n",
+      "empty_title": "text",
+      "tokenizer_revision": "e04d38a7d68c60a7a95390045400a555127ab033"
+    }
+  },
+  "service": "fusion-0.75",
+  "inner_hybrid": "fusion-0.75"
+}

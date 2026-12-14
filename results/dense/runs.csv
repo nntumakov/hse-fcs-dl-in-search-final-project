@@ -1,0 +1,36 @@
+split,stage,system,control,factor,corpus,N,n_queries,artifact
+train,010,e5-exact,phrase,encoder,MIRACL-RU v1.0 / sample seed 20260605,500000,256,train/e5-exact/run.json
+train,012,e5-ivf-1024-1,e5-exact,IVF,MIRACL-RU v1.0 / sample seed 20260605,500000,256,train/e5-ivf-1024-1/run.json
+train,012,e5-ivf-1024-16,e5-exact,IVF,MIRACL-RU v1.0 / sample seed 20260605,500000,256,train/e5-ivf-1024-16/run.json
+train,012,e5-ivf-1024-4,e5-exact,IVF,MIRACL-RU v1.0 / sample seed 20260605,500000,256,train/e5-ivf-1024-4/run.json
+train,012,e5-ivf-1024-64,e5-exact,IVF,MIRACL-RU v1.0 / sample seed 20260605,500000,256,train/e5-ivf-1024-64/run.json
+train,012,e5-ivf-256-1,e5-exact,IVF,MIRACL-RU v1.0 / sample seed 20260605,500000,256,train/e5-ivf-256-1/run.json
+train,012,e5-ivf-256-16,e5-exact,IVF,MIRACL-RU v1.0 / sample seed 20260605,500000,256,train/e5-ivf-256-16/run.json
+train,012,e5-ivf-256-4,e5-exact,IVF,MIRACL-RU v1.0 / sample seed 20260605,500000,256,train/e5-ivf-256-4/run.json
+train,012,e5-ivf-256-64,e5-exact,IVF,MIRACL-RU v1.0 / sample seed 20260605,500000,256,train/e5-ivf-256-64/run.json
+train,010,e5-no-prefix,e5-exact,query prefix,MIRACL-RU v1.0 / sample seed 20260605,500000,256,train/e5-no-prefix/run.json
+train,013,fusion-0.25,e5-exact,fusion weight,MIRACL-RU v1.0 / sample seed 20260605,500000,256,train/fusion-0.25/run.json
+train,013,fusion-0.50,e5-exact,fusion weight,MIRACL-RU v1.0 / sample seed 20260605,500000,256,train/fusion-0.50/run.json
+train,013,fusion-0.75,e5-exact,fusion weight,MIRACL-RU v1.0 / sample seed 20260605,500000,256,train/fusion-0.75/run.json
+train,010,minilm-exact,phrase,encoder,MIRACL-RU v1.0 / sample seed 20260605,500000,256,train/minilm-exact/run.json
+dev,014,e5-exact,phrase,frozen encoder,MIRACL-RU v1.0 / sample seed 20260605,500000,1252,dev/e5-exact/run.json
+dev,014,e5-ivf-256-64,e5-exact,frozen index,MIRACL-RU v1.0 / sample seed 20260605,500000,1252,dev/e5-ivf-256-64/run.json
+dev,014,fusion-0.75,e5-exact,fusion weight,MIRACL-RU v1.0 / sample seed 20260605,500000,1252,dev/fusion-0.75/run.json
+dev,014,minilm-exact,phrase,frozen encoder,MIRACL-RU v1.0 / sample seed 20260605,500000,1252,dev/minilm-exact/run.json
+pilot,009,e5-batch-16,e5,batch,pilot_ids,2048,0,diagnostics/encode-e5.json
+pilot,009,e5-batch-32,e5,batch,pilot_ids,2048,0,diagnostics/encode-e5.json
+pilot,009,e5-batch-64,e5,batch,pilot_ids,2048,0,diagnostics/encode-e5.json
+pilot,009,minilm-batch-16,minilm,batch,pilot_ids,2048,0,diagnostics/encode-minilm.json
+pilot,009,minilm-batch-32,minilm,batch,pilot_ids,2048,0,diagnostics/encode-minilm.json
+pilot,009,minilm-batch-64,minilm,batch,pilot_ids,2048,0,diagnostics/encode-minilm.json
+pilot,011,e5-geometry,same rows,encoder,geometry_ids,8192,256,diagnostics/geometry.csv
+pilot,011,minilm-geometry,same rows,encoder,geometry_ids,8192,256,diagnostics/geometry.csv
+pilot,011,e5-layer-6,e5-layer-12,layer,geometry_ids,8192,256,diagnostics/layers.csv
+pilot,011,e5-layer-9,e5-layer-12,layer,geometry_ids,8192,256,diagnostics/layers.csv
+pilot,011,e5-layer-12,e5-layer-12,layer,geometry_ids,8192,256,diagnostics/layers.csv
+pilot,011,e5-text,e5-title-text,document fields,field_ids,20000,256,diagnostics/fields_20000.csv
+pilot,011,e5-title-text,e5-title-text,document fields,field_ids,20000,256,diagnostics/fields_20000.csv
+test-b,014,fusion-0.75,phrase,frozen top-10,MIRACL-RU v1.0 / sample seed 20260605,500000,718,test-b/fusion-0.75/top10.tsv
+test-b,014,minilm-exact,phrase,frozen top-10,MIRACL-RU v1.0 / sample seed 20260605,500000,718,test-b/minilm-exact/top10.tsv
+test-b,014,e5-exact,phrase,frozen top-10,MIRACL-RU v1.0 / sample seed 20260605,500000,718,test-b/e5-exact/top10.tsv
+test-b,014,phrase,phrase,frozen top-10,MIRACL-RU v1.0 / sample seed 20260605,500000,718,../bm25/test-b/top10.tsv

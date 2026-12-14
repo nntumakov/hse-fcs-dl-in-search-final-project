@@ -1,0 +1,37 @@
+{
+  "model": "e5",
+  "nlist": 256,
+  "seed": 20260605,
+  "batch_size": 2048,
+  "max_iter": 30,
+  "n_init": 1,
+  "fit_rows": 32768,
+  "fit_s": 1.5589322509986232,
+  "assign_s": 0.7001542239995615,
+  "index_bytes": 2788872,
+  "matrix_bytes": 1536000128,
+  "peak_rss_mib": 2222.78515625,
+  "size_min": 1,
+  "size_p50": 1908.0,
+  "size_p95": 4558.25,
+  "size_max": 8046,
+  "inputs": {
+    "docs.npy": [
+      1536000128,
+      1797067926744896568
+    ],
+    "ivf.py": [
+      4780,
+      1797071378603702272
+    ],
+    "slice_ids.txt": [
+      4975907,
+      1797064611588010564
+    ]
+  },
+  "matrix": "embeddings/e5/docs.npy",
+  "ids": "sample/slice_ids.txt",
+  "rss_source": "VmHWM, repeated build",
+  "rss_repeat_fit_s": 1.802104378999502,
+  "rss_repeat_assign_s": 0.6685992320017249
+}

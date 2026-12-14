@@ -1,0 +1,39 @@
+{
+  "split": "train",
+  "n_queries": 256,
+  "n_docs": 20000,
+  "ids": "results/dense/diagnostics/field_ids.txt",
+  "sha256": "c15a976998beb9cdb9c22f97dacdf0a129edd6d2609ce292f08446d94326ea45",
+  "layers": [
+    6,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "transforms": [
+    "raw",
+    "center",
+    "standard",
+    "remove_1",
+    "remove_2",
+    "remove_5",
+    "remove_10"
+  ],
+  "seed": 20260605,
+  "n_pairs": 20000,
+  "fit": "documents",
+  "input": "masked mean + L2",
+  "std_ddof": 0,
+  "pca_solver": "covariance_eigh",
+  "depth": 1000,
+  "max_loss": 0.02,
+  "baseline": "raw",
+  "best12": "raw",
+  "raw12_ndcg": 0.8934007660956359,
+  "best12_ndcg": 0.8934007660956359,
+  "pass_raw12": 0,
+  "pass_best12": 0,
+  "selected": null
+}

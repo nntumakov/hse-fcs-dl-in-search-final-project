@@ -1,0 +1,13 @@
+{
+  "systems": {
+    "e5-fp16-exact": {
+      "model": "e5-fp16",
+      "nlist": 0,
+      "weights": "float16",
+      "vectors": "float32",
+      "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+      "batch": 64
+    }
+  },
+  "depth": 1000
+}

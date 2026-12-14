@@ -1,0 +1,59 @@
+{
+  "model": "minilm",
+  "revision": "e04d38a7d68c60a7a95390045400a555127ab033",
+  "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "seed": 20260605,
+  "corpus": "MIRACL-RU v1.0 / sample seed 20260605",
+  "fields": "title + newline + text",
+  "pooling": "masked mean + L2",
+  "dtype": "float32",
+  "role_prefix": false,
+  "max_length": 128,
+  "shape": [
+    500000,
+    384
+  ],
+  "pilot": [
+    {
+      "batch": 16,
+      "docs_s": 1101.2653951827356,
+      "tokens_s": 83566.04004090244,
+      "vram_mib": 494.12646484375
+    },
+    {
+      "batch": 32,
+      "docs_s": 1708.7007738412003,
+      "tokens_s": 129659.35178689726,
+      "vram_mib": 531.11865234375
+    },
+    {
+      "batch": 64,
+      "docs_s": 1829.0098847002143,
+      "tokens_s": 138788.62799888744,
+      "vram_mib": 604.81884765625
+    }
+  ],
+  "padding_error": 9.12696123123169e-08,
+  "pre_norm": [
+    3.8632094860076904,
+    5.831219673156738,
+    4.103213310241699,
+    2.8373935222625732
+  ],
+  "post_norm_max_error": 1.7881393432617188e-07,
+  "truncated_fraction": 0.23095703125,
+  "batch": 64,
+  "build_s": 296.35427071400045,
+  "docs_s": 1687.1698821662328,
+  "tokens": 37955179,
+  "tokens_s": 128073.66976205655,
+  "matrix_bytes": 768000128,
+  "weight_bytes": 470693617,
+  "weights_prepare_s": 0.0002696149986149976,
+  "load_s": 2.3191131919993495,
+  "peak_rss_mib": 2529.4140625,
+  "vram_mib": 605.8505859375,
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.6"
+}
