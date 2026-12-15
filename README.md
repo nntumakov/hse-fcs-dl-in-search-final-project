@@ -14,7 +14,7 @@
 
 На 20 вопросах test-b у точного гибрида nDCG@10 равен 0,27105, у BM25 0,23260. Прямой ответ нашелся в пуле только для 6 вопросов. Перестановочный тест не подтвердил преимущество гибрида (p = 0,5278).
 
-[Презентация](presentation/slides.pdf) и [результаты 16 систем](results/compress/summary/final_quality_cost.csv).
+[Презентация](presentation.pdf) и [результаты 16 систем](results/compress/summary/final_quality_cost.csv).
 
 ## Ноутбуки
 
